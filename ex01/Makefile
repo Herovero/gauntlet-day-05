@@ -25,7 +25,7 @@ clean:
 
 # `make fclean`: remove objects AND the binary
 fclean: clean
-	rm -f $(NAME)
+	rm -f $(NAME) save.dat
 
 # `make re`: rebuild everything from scratch
 re: fclean all
